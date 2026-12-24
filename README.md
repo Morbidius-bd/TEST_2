@@ -37,7 +37,7 @@ Circuit simulation : [https://wokwi.com/projects/484316021198833665
 
 1. It was a pain to relearn how Arduino worked, I had forgotten how to connect new parts to the main component and had to watch tutorials. Upside was the memory was refreshed
    
-3. Tried to use Google teachable machine to train my models (originally and open hand and a banana) but upon exporting their files, the code wouldn't run in pycharm, so I had to use AI to find an alternative route/easier one. This led me to just use Arduino uno, then connect copy the code to pycharm so as to have it near my webcam code and make it way easier. From now on, I will stick to Arduino, but at lleast in the process I learnt how to make a new directory in pycharm instead of having all my project files mixed up.
+3. Tried to use Google teachable machine to train my models (originally an open hand and a banana) but upon exporting their files, the code wouldn't run in pycharm, so I had to use AI to find an alternative route/easier one. This led me to just use Arduino uno, then connect copy the code to pycharm so as to have it near my webcam code and make it way easier. From now on, I will stick to Arduino, but at lleast in the process I learnt how to make a new directory in pycharm instead of having all my project files mixed up.
    
 4. Having to reinstall Opencv everytime I failed and even installing two conflicting versions Numpy which prevented the code from working eventhough it was all good to go. Now I will ensure I have all the steps chronologically marked down before attempting to finish a project or move forward with it, instead of always doing a frustrating back and forth with AI.
  
